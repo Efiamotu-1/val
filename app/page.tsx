@@ -146,7 +146,7 @@ export default function Home() {
             </h2>
             <div className="space-y-6 text-lg md:text-xl text-gray-700 leading-relaxed">
               <p className="font-serif">
-                I wanted to build something that captures how I feel about you. This Valentine's Day felt like the perfect moment to tell you what's been on my mind – how grateful I am for who you are and what you bring to my life.
+                I wanted to build something that captures the moment. This Valentine's Day felt like the perfect moment to tell you how grateful I am for who you are and what you bring to my life.
               </p>
               <p className="font-serif">
                 There's something beautiful about the way you show up for people. You prioritize others in ways that most won't, always ready to support those who matter to you. That generosity of spirit? It doesn't go unnoticed. It's one of the things that makes you unforgettable. Beyond that, you're just genuinely delightful – every conversation feels easy, every moment together feels natural. And can we talk about how you find humor in literally anything I say? That alone makes my day brighter.
